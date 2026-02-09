@@ -275,15 +275,6 @@ Recomenda/
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
----
-
-## Author
-
-**Boktiar Ahmed Bappy**
-- Email: entbappy73@gmail.com
-- GitHub: [@entbappy](https://github.com/entbappy)
-
-
 
 **If you find this project useful, please consider giving it a star on GitHub!**
 
